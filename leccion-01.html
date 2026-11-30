@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Places We Visit · English 2.º Básico</title>
+<style>
+:root{font:100%/1.6 system-ui,sans-serif;color:var(--navy);background:var(--surface);--navy:#1B2A4A;--blue:#2563EB;--orange:#F57C00;--paper:#fff;--surface:#f4f5f7;--line:#d3d8e2}
+*{box-sizing:border-box}body{margin:0}main, .wrap{width:min(64rem,calc(100% - 2rem));margin:auto}header{background:var(--navy);color:var(--paper);border-bottom:.4rem solid var(--orange);padding:1.6rem 0 2.5rem}h1{font-size:clamp(2.1rem,6vw,4rem);line-height:1.07;margin:.8rem 0}h2{margin-top:0;color:var(--blue);line-height:1.2}h3{line-height:1.3}.subtitle{font-size:1.24rem;margin:.1rem 0 .8rem}.brand{color:var(--orange);font-weight:700}nav{display:flex;gap:.45rem 1.15rem;flex-wrap:wrap}header a{color:var(--paper)}a{color:var(--blue);font-weight:650;text-underline-offset:.2em}section{background:var(--paper);border:1px solid var(--line);border-radius:1rem;padding:clamp(1rem,4vw,2rem);margin:1rem 0}section[id]{scroll-margin:1rem}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:.75rem}.card{padding:.8rem;border:1px solid var(--line);border-radius:.7rem;background:#f2f6ff}.card p{margin:.35rem 0}.icon{font-size:1.65rem}button,select,textarea{font:inherit}button{background:var(--blue);color:var(--paper);padding:.45rem .75rem;border:1px solid transparent;border-radius:.45rem;cursor:pointer}button.secondary{background:var(--paper);color:var(--blue);border-color:#64758e}button:disabled{opacity:.55;cursor:default}:focus-visible{outline:3px solid var(--blue);outline-offset:3px}.feedback{font-weight:650;border-inline-start:.2rem solid transparent;padding-inline-start:.45rem;color:var(--navy);min-height:1.6em}.feedback[data-ok="true"]{color:var(--blue)}.feedback[data-ok="false"]:not(:empty){border-inline-start-color:var(--orange)}.question{border:1px solid var(--line);border-radius:.6rem;margin:0 0 .75rem;padding:.6rem .75rem;min-width:0}.question legend{font-weight:650;max-width:100%}select{max-width:100%;background:var(--paper);color:var(--navy);padding:.35rem;border:1px solid #64758e;border-radius:.35rem}.question label{display:block}textarea{width:100%;border:1px solid #64758e;border-radius:.5rem;padding:.6rem;resize:vertical}summary{cursor:pointer;font-weight:700;color:var(--navy)}blockquote{border-left:.3rem solid var(--orange);margin:1rem 0;padding:.4rem .85rem;background:#fff1e3}.subject{color:var(--navy);font-weight:750}.verb{color:var(--blue);font-weight:750}.rest{color:var(--navy);background:#fff1e3;border-radius:.2em;padding-inline:.15em;font-weight:750}table{border-collapse:collapse;width:100%;table-layout:fixed}th,td{text-align:left;padding:.45rem;border-bottom:1px solid var(--line);overflow-wrap:anywhere}footer{padding:1rem 0 2rem}.small{font-size:.95rem}.navlinks{margin-bottom:1.5rem}
+header :focus-visible{outline-color:var(--orange)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<nav aria-label="Unidad"><a href="index.html">Índice de la unidad</a><a href="leccion-02.html">Siguiente · Semana 2</a><a href="https://guateverso.com/colegio/course/section.php?id=278" target="_blank" rel="noopener">Semana 1 en Moodle</a></nav>
+<p class="brand">Colegio EducaGuate Virtual · English · Segundo Básico</p>
+<h1 lang="en">Places We Visit</h1><p class="subtitle">Lugares que visitamos · Países y nacionalidades</p>
+<nav aria-label="En esta guía" class="navlinks"><a href="#vocab">Vocabulario</a><a href="#grammar">Gramática</a><a href="#listen">Escucha</a><a href="#speak">Habla</a><a href="#write">Escritura</a><a href="#exit">Repaso</a></nav>
+</div></header>
+<main>
+<section>
+<h2>Tu ruta de aprendizaje</h2>
+<p>Al terminar, podrás reconocer lugares, países y nacionalidades en una conversación breve, preguntar de dónde viene alguien y presentarte usando <span lang="en">am, is</span> y <span lang="en">are</span>.</p>
+<details><summary>Competencia e indicador del CNB</summary><p><strong>Competencia 1.</strong> Comprende frases sencillas y vocabulario específico sobre temas conocidos en diálogos y enunciados orales breves.</p><p><strong>Indicador 1.1.</strong> Distingue el significado del vocabulario básico sobre temas familiares.</p><p><strong>Saberes 1.1.1 y 1.1.2.</strong> Lugares que visitamos y adjetivos de nacionalidad.</p></details>
+</section>
+<section id="vocab">
+<h2 lang="en">Warm-up &amp; Vocabulary Bank</h2>
+<p>Imagina que conoces a alguien en Antigua Guatemala. ¿Dónde están? ¿De dónde es? Escucha cada tarjeta y voltéala para ver su significado.</p>
+<div id="cards" class="grid"></div>
+<audio id="vocabulary-audio" preload="none" hidden></audio>
+</section>
+<section id="grammar">
+<h2 lang="en">Grammar Lab</h2>
+<p>Usa <strong lang="en">from + país</strong> para indicar procedencia y un <strong>adjetivo</strong> para indicar nacionalidad. En inglés, los países y las nacionalidades llevan mayúscula.</p>
+<blockquote lang="en"><span class="subject">I</span> <span class="verb">am</span> <span class="rest">from Guatemala.</span> / <span class="subject">I</span> <span class="verb">am</span> <span class="rest">Guatemalan.</span></blockquote>
+<table lang="en"><thead><tr><th>Affirmative</th><th>Negative</th><th>Question</th></tr></thead><tbody>
+<tr><td><span class="subject">I</span> <span class="verb">am</span> <span class="rest">Guatemalan.</span></td><td>I am not Canadian.</td><td>Am I in the right place?</td></tr>
+<tr><td><span class="subject">She</span> <span class="verb">is</span> <span class="rest">Canadian.</span></td><td>She isn't Mexican.</td><td>Is she Canadian?</td></tr>
+<tr><td><span class="subject">They</span> <span class="verb">are</span> <span class="rest">Mexican.</span></td><td>They aren't Canadian.</td><td>Are they Mexican?</td></tr>
+</tbody></table>
+<h3 lang="en">Common Mistakes to Avoid</h3>
+<table><thead><tr><th>Evita</th><th>Usa</th></tr></thead><tbody lang="en"><tr><td>I am from Mexican.</td><td>I am from Mexico.</td></tr><tr><td>They is Guatemalan.</td><td>They are Guatemalan.</td></tr><tr><td>Are she Canadian?</td><td>Is she Canadian?</td></tr></tbody></table>
+<h3>Completa las cinco oraciones</h3><div id="grammar-questions"></div>
+</section>
+<section id="listen">
+<h2 lang="en">Listening Studio</h2>
+<p>Escucha a tres jóvenes que se conocen en Antigua Guatemala. Identifica un país, una nacionalidad y un lugar.</p>
+<button type="button" data-listen="normal">Play Audio · Normal</button>
+<button type="button" class="secondary" data-listen="lento">Slow · Lento</button>
+<button type="button" class="secondary" id="stop">Detener audio</button>
+<audio id="dialogue-audio" preload="none" hidden></audio>
+<p id="audio-status" role="status"></p>
+<details><summary lang="en">Show / Hide Transcript</summary><div lang="en"><p><strong>Sara:</strong> Hi! I'm Sara. I'm from Guatemala. I'm Guatemalan. Welcome to Antigua!</p><p><strong>Leo:</strong> Thanks! I'm Leo, and I'm from Mexico. I'm Mexican. Are you from Guatemala, Maya?</p><p><strong>Maya:</strong> No, I'm not. I'm from Canada. I'm Canadian. I'm visiting the museum today.</p><p><strong>Sara:</strong> Great! Leo and I are visiting the market. See you at the central park this afternoon!</p></div></details>
+<h3>Comprueba lo que escuchaste</h3><div id="listen-questions"></div>
+</section>
+<section id="speak">
+<h2 lang="en">Speaking Corner</h2>
+<p>Escucha la presentación modelo y repítela. Marca la sílaba en negrita: <span lang="en">Guate<strong>ma</strong>lan, <strong>Mex</strong>ican, Ca<strong>na</strong>dian</span>.</p>
+<blockquote lang="en">Hello! My name is Sara. I am from Guatemala. I am Guatemalan. I am visiting the central park.</blockquote>
+<button type="button" data-say="Hello! My name is Sara. I am from Guatemala. I am Guatemalan. I am visiting the central park.">Escuchar modelo</button>
+<p lang="en"><strong>Sentence starters:</strong> Hello! My name is … / I am from … / I am … / I am visiting …</p>
+<p>Ensaya con el cronómetro. Graba de 30 a 45 segundos con la grabadora de tu dispositivo y adjunta el MP3 o M4A al foro.</p>
+<button type="button" id="timer-start">Iniciar 45 segundos</button>
+<button type="button" class="secondary" id="timer-reset">Reiniciar</button>
+<output id="clock" aria-label="Tiempo restante">0:45</output><p id="timer-status" role="status"></p>
+</section>
+<section id="write">
+<h2 lang="en">Writing Workshop</h2>
+<p>Escribe cinco oraciones en inglés sobre los lugares que visitas. ¿Dónde estás? ¿Qué lugar visitas primero? ¿Qué hay allí? ¿Adónde vas después?</p>
+<blockquote lang="en">I am in Antigua Guatemala. <strong>First</strong>, I visit the central park. The park is near the market. <strong>Then</strong>, I visit the museum. The museum is my favorite place.</blockquote>
+<label for="draft"><strong>Borrador de cinco oraciones</strong></label>
+<textarea id="draft" lang="en" rows="5" spellcheck="true" aria-describedby="words draft-help"></textarea>
+<p id="words">0 palabras</p><p id="draft-help" class="small">Redacta aquí tu borrador. La guía bloquea el pegado en esta caja y puedes copiar tu texto para entregarlo en Moodle.</p>
+<details><summary>Lista de cotejo para el foro</summary><ul><li>Incluí mi nombre, país, nacionalidad y un lugar en el audio de 30 a 45 segundos.</li><li>Escribí cinco oraciones en inglés sobre los lugares que visito.</li><li>Revisé <span lang="en">am, is, are</span> y las mayúsculas de países y nacionalidades.</li><li>Respondí a dos compañeros, con una pregunta en inglés para cada uno.</li></ul></details>
+<p><strong>Foro formativo.</strong> La calificación de la semana se registra en el cuestionario de Moodle (10 puntos).</p>
+<p><a href="https://guateverso.com/colegio/mod/forum/view.php?id=949" target="_blank" rel="noopener">Entregar en el foro «Hello from…!»</a></p>
+</section>
+<section id="exit">
+<h2 lang="en">Exit Ticket</h2>
+<p>Responde las tres preguntas y calcula tu resultado de práctica antes de abrir el cuestionario de Moodle.</p>
+<div id="exit-questions"></div>
+<button type="button" id="grade">Ver resultado</button><p id="score" role="status"></p>
+<p><a href="https://guateverso.com/colegio/mod/quiz/view.php?id=950" target="_blank" rel="noopener">Abrir el cuestionario de la Semana 1 (10 puntos)</a></p>
+</section>
+<footer><nav aria-label="Volver a la unidad"><a href="index.html">Índice de la unidad</a><a href="leccion-02.html">Siguiente · Semana 2</a><a href="https://guateverso.com/colegio/course/section.php?id=278" target="_blank" rel="noopener">Semana 1 en Moodle</a></nav></footer>
+</main>
+<script>
+const words = [
+  ['01-01', '🏛️', 'museum', 'museo'],
+  ['01-02', '🧺', 'market', 'mercado'],
+  ['01-03', '🌳', 'central park', 'parque central'],
+  ['01-04', '🇬🇹', 'Guatemala — Guatemalan', 'Guatemala — guatemalteco/a'],
+  ['01-05', '🇲🇽', 'Mexico — Mexican', 'México — mexicano/a'],
+  ['01-06', '🇨🇦', 'Canada — Canadian', 'Canadá — canadiense']
+];
+const questionSets = {
+  grammar: [
+    ['I ___ from Guatemala.', ['are','am','is'], 1, 'Con I usamos am.'],
+    ['Maya ___ Canadian.', ['is','am','are'], 0, 'Maya equivale a she. Con she usamos is.'],
+    ['They ___ not from Mexico.', ['is','am','are'], 2, 'Con they usamos are. La negación se forma con not.'],
+    ['___ Leo Mexican?', ['Are','Am','Is'], 2, 'Para preguntar por Leo usamos Is antes del sujeto.'],
+    ['Sara is from ___.', ['Guatemalan','Guatemala','guatemalan'], 1, 'Después de from escribimos el nombre del país.']
+  ],
+  listen: [
+    ['Where is Leo from?', ['Canada','Guatemala','Mexico'], 2, 'Leo dice: “I’m from Mexico.”'],
+    ['What nationality is Maya?', ['Canadian','Guatemalan','Mexican'], 0, 'Maya dice: “I’m Canadian.”'],
+    ['Where is Maya going today?', ['The market','The museum','The bus station'], 1, 'Maya dice: “I’m visiting the museum today.”']
+  ],
+  exit: [
+    ['A place to see exhibits is a ___.', ['museum','market','bus station'], 0, 'En un museum se visitan exhibiciones.'],
+    ['We ___ from Canada.', ['am','is','are'], 2, 'We va con are.'],
+    ['Are Ana and Leo Mexican? · Yes, ___.', ['she is','they are','he is'], 1, 'Ana and Leo son dos personas. La respuesta corta es Yes, they are.']
+  ]
+};
+const find = id => document.getElementById(id);
+const audioStatus = find('audio-status');
+const dialogue = find('dialogue-audio');
+let playbackRequest = 0;
+function stopDialogue() {
+  playbackRequest += 1;
+  dialogue.pause();
+  if (dialogue.readyState > 0) dialogue.currentTime = 0;
+  audioStatus.textContent = '';
+}
+
+const vocabularyPlayer = find('vocabulary-audio');
+let vocabularyStatus;
+function stopVocabulary() {
+  vocabularyPlayer.pause();
+  if (vocabularyPlayer.readyState > 0) vocabularyPlayer.currentTime = 0;
+  if (vocabularyStatus) vocabularyStatus.textContent = '';
+  vocabularyStatus = null;
+}
+async function playVocabulary(clip, status) {
+  window.speechSynthesis?.cancel();
+  stopDialogue();
+  stopVocabulary();
+  vocabularyStatus = status;
+  vocabularyPlayer.src = 'warm-up-' + clip + '.mp3';
+  try {
+    await vocabularyPlayer.play();
+  } catch (error) {
+    if (vocabularyStatus === status && error.name !== 'AbortError') {
+      status.textContent = 'No se pudo reproducir. Abre la guía junto con su carpeta de audio.';
+    }
+  }
+}
+let activeSpeech;
+function speak(text, rate = 1, source) {
+  stopVocabulary();
+  stopDialogue();
+  const status = source?.parentElement.querySelector('.speech-status');
+  if (!('speechSynthesis' in window)) {
+    if (status) status.textContent = 'Audio no disponible en este navegador.';
+    return;
+  }
+  if (status) status.textContent = '';
+  speechSynthesis.cancel();
+  const speech = new SpeechSynthesisUtterance(text);
+  speech.lang = 'en-US';
+  speech.rate = rate;
+  const voice = speechSynthesis.getVoices().find(item => item.lang === 'en-US' && item.localService)
+    ?? speechSynthesis.getVoices().find(item => item.lang === 'en-US');
+  if (voice) speech.voice = voice;
+  activeSpeech = speech;
+  speech.onerror = event => {
+    if (activeSpeech === speech && status && !['canceled', 'interrupted'].includes(event.error)) {
+      status.textContent = 'No se pudo reproducir el audio. Usa el texto modelo o la transcripción.';
+    }
+  };
+  speechSynthesis.speak(speech);
+}
+for (const [clip, icon, english, spanish] of words) {
+  const card = document.createElement('article');
+  card.className = 'card';
+  card.innerHTML = '<div class="icon" aria-hidden="true"></div><p><strong lang="en"></strong></p><p class="meaning" hidden></p><button type="button" class="secondary" aria-expanded="false">Ver significado</button> <button type="button">Escuchar</button><p class="speech-status" role="status"></p>';
+  card.querySelector('.icon').textContent = icon;
+  card.querySelector('strong').textContent = english;
+  const meaning = card.querySelector('.meaning');
+  meaning.textContent = spanish;
+  const [flip, audio] = card.querySelectorAll('button');
+  meaning.id = 'meaning-' + find('cards').childElementCount;
+  flip.setAttribute('aria-controls', meaning.id);
+  flip.setAttribute('aria-label', 'Ver significado de ' + english);
+  audio.setAttribute('aria-label', 'Escuchar ' + english);
+  flip.addEventListener('click', () => {
+    meaning.hidden = !meaning.hidden;
+    const label = meaning.hidden ? 'Ver significado' : 'Ocultar significado';
+    flip.textContent = label;
+    flip.setAttribute('aria-label', label + ' de ' + english);
+    flip.setAttribute('aria-expanded', String(!meaning.hidden));
+  });
+  const status = card.querySelector('.speech-status');
+  audio.addEventListener('click', () => playVocabulary(clip, status));
+  find('cards').append(card);
+}
+for (const [group, questions] of Object.entries(questionSets)) {
+  questions.forEach(([prompt, choices, correct, explanation], index) => {
+    const item = document.createElement('fieldset');
+    item.className = 'question';
+    item.innerHTML = '<legend lang="en"></legend><label>Elige una opción<br><select><option value="">Selecciona</option></select></label><p class="feedback" role="status"></p>';
+    item.querySelector('legend').textContent = (index + 1) + '. ' + prompt;
+    const select = item.querySelector('select');
+    select.id = group + '-' + index;
+    for (const [i, choice] of choices.entries()) {
+      const option = new Option(choice, String(i));
+      option.lang = 'en';
+      select.add(option);
+    }
+    select.addEventListener('change', () => {
+      const result = item.querySelector('.feedback');
+      const isCorrect = select.value === String(correct);
+      result.dataset.ok = String(isCorrect);
+      result.textContent = select.value ? (isCorrect ? 'Correcto. ' : 'Inténtalo de nuevo. ') + explanation : '';
+      if (group === 'exit') find('score').textContent = '';
+    });
+    find(group + '-questions').append(item);
+  });
+}
+document.querySelectorAll('[data-listen]').forEach(button => button.addEventListener('click', async () => {
+  window.speechSynthesis?.cancel();
+  stopVocabulary();
+  stopDialogue();
+  const request = playbackRequest;
+  const mode = button.dataset.listen;
+  dialogue.src = 'semana-01-' + mode + '.mp3';
+  try {
+    await dialogue.play();
+    if (request === playbackRequest) {
+      audioStatus.textContent = mode === 'normal' ? 'Reproduciendo a ritmo normal.' : 'Reproduciendo a ritmo lento.';
+    }
+  } catch {
+    if (request === playbackRequest) {
+      audioStatus.textContent = 'No se pudo reproducir el diálogo. Intenta de nuevo o abre la transcripción.';
+    }
+  }
+}));
+dialogue.addEventListener('ended', () => {
+  audioStatus.textContent = 'Terminó el diálogo.';
+});
+const speakingButton = document.querySelector('[data-say]');
+const speakingStatus = document.createElement('span');
+speakingStatus.className = 'speech-status';
+speakingStatus.setAttribute('role', 'status');
+speakingButton.after(speakingStatus);
+speakingButton.addEventListener('click', () => speak(speakingButton.dataset.say, 1, speakingButton));
+find('stop').addEventListener('click', stopDialogue);
+let timer;
+function resetTimer() {
+  clearInterval(timer);
+  find('clock').textContent = '0:45';
+  find('timer-status').textContent = '';
+  find('timer-start').disabled = false;
+}
+find('timer-reset').addEventListener('click', resetTimer);
+find('timer-start').addEventListener('click', () => {
+  resetTimer();
+  find('timer-start').disabled = true;
+  find('timer-status').textContent = 'Cronómetro iniciado.';
+  const end = Date.now() + 45000;
+  timer = setInterval(() => {
+    const remaining = Math.max(0, Math.ceil((end - Date.now()) / 1000));
+    find('clock').textContent = '0:' + String(remaining).padStart(2, '0');
+    if (remaining === 0) {
+      clearInterval(timer);
+      find('timer-start').disabled = false;
+      find('timer-status').textContent = 'Terminó el ensayo.';
+    }
+  }, 250);
+});
+find('draft').addEventListener('paste', event => event.preventDefault());
+find('draft').addEventListener('input', event => {
+  const count = event.target.value.trim().split(/\s+/).filter(Boolean).length;
+  find('words').textContent = count + (count === 1 ? ' palabra' : ' palabras');
+});
+find('grade').addEventListener('click', () => {
+  const selected = [...find('exit-questions').querySelectorAll('select')].map(select => select.value);
+  if (selected.includes('')) {
+    find('score').textContent = 'Responde las tres preguntas para ver el resultado.';
+    return;
+  }
+  const correct = selected.filter((value, i) => value === String(questionSets.exit[i][2])).length;
+  find('score').textContent = 'Resultado de práctica: ' + correct + ' de 3.';
+});
+</script>
+</body>
+</html>
